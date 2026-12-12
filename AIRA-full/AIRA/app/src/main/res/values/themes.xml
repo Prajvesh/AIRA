@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aira_black">#02040A</color>
+    <color name="ic_launcher_background">#07122B</color>
+
+    <style name="Theme.AIRA" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/aira_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
