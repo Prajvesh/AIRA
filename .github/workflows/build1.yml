@@ -1,0 +1,8 @@
+      - name: Build debug APK
+        run: |
+          gradle assembleDebug --stacktrace --console=plain 2>&1 | tee build.log
+          exit ${PIPESTATUS[0]}
+
+      - name: Show errors
+        if: failure()
+        run: grep -E "^e: |What went wrong|Execution failed|error:" -A4 build.log | head -80
